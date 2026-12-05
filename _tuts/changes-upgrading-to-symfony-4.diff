@@ -511,10 +511,10 @@ index 0000000..75d5be8
 +
 +require dirname(__DIR__).'/vendor/symfony/phpunit-bridge/bin/simple-phpunit';
 diff --git a/composer.json b/composer.json
-index 36e5a02..3517315 100644
+index 2f69bde..34bec76 100644
 --- a/composer.json
 +++ b/composer.json
-@@ -4,72 +4,81 @@
+@@ -4,70 +4,52 @@
      "type": "project",
      "autoload": {
          "psr-4": {
@@ -576,27 +576,8 @@ index 36e5a02..3517315 100644
      "require-dev": {
 -        "sensio/generator-bundle": "^3.0",
 -        "symfony/phpunit-bridge": "^3.0"
-+        "symfony/debug-pack": "^1.0",
-+        "symfony/dotenv": "^4.0",
-+        "symfony/phpunit-bridge": "^4.0",
-+        "symfony/web-server-bundle": "^4.0"
-+    },
-+    "config": {
-+        "preferred-install": {
-+            "*": "dist"
-+        },
-+        "sort-packages": true,
-+        "platform": {
-+            "php": "7.2.0"
-+        }
-+    },
-+    "replace": {
-+        "symfony/polyfill-iconv": "*",
-+        "symfony/polyfill-php71": "*",
-+        "symfony/polyfill-php70": "*",
-+        "symfony/polyfill-php56": "*"
-     },
-     "scripts": {
+-    },
+-    "scripts": {
 -        "symfony-scripts": [
 -            "Incenteev\\ParameterHandler\\ScriptHandler::buildParameters",
 -            "Sensio\\Bundle\\DistributionBundle\\Composer\\ScriptHandler::buildBootstrap",
@@ -605,19 +586,13 @@ index 36e5a02..3517315 100644
 -            "Sensio\\Bundle\\DistributionBundle\\Composer\\ScriptHandler::installRequirementsFile",
 -            "Sensio\\Bundle\\DistributionBundle\\Composer\\ScriptHandler::prepareDeploymentTarget"
 -        ],
-+        "auto-scripts": {
-+            "cache:clear": "symfony-cmd",
-+            "assets:install --symlink --relative %PUBLIC_DIR%": "symfony-cmd"
-+        },
-         "post-install-cmd": [
+-        "post-install-cmd": [
 -            "@symfony-scripts"
-+            "@auto-scripts"
-         ],
-         "post-update-cmd": [
+-        ],
+-        "post-update-cmd": [
 -            "@symfony-scripts"
-+            "@auto-scripts"
-         ]
-     },
+-        ]
+-    },
 -    "extra": {
 -        "symfony-app-dir": "app",
 -        "symfony-bin-dir": "bin",
@@ -629,29 +604,62 @@ index 36e5a02..3517315 100644
 -            "file": "app/config/parameters.yml"
 -        },
 -        "branch-alias": null
++        "symfony/debug-pack": "^1.0",
++        "symfony/dotenv": "^4.0",
++        "symfony/phpunit-bridge": "^4.0",
++        "symfony/web-server-bundle": "^4.0"
+     },
+     "config": {
++        "preferred-install": {
++            "*": "dist"
++        },
++        "sort-packages": true,
+         "platform": {
+             "php": "7.2.0"
+         },
+@@ -76,5 +58,32 @@
+                 "block": false
+             }
+         }
++    },
++    "replace": {
++        "symfony/polyfill-iconv": "*",
++        "symfony/polyfill-php71": "*",
++        "symfony/polyfill-php70": "*",
++        "symfony/polyfill-php56": "*"
++    },
++    "scripts": {
++        "auto-scripts": {
++            "cache:clear": "symfony-cmd",
++            "assets:install --symlink --relative %PUBLIC_DIR%": "symfony-cmd"
++        },
++        "post-install-cmd": [
++            "@auto-scripts"
++        ],
++        "post-update-cmd": [
++            "@auto-scripts"
++        ]
++    },
 +    "conflict": {
 +        "symfony/symfony": "*"
-     },
--    "config": {
--        "platform": {
--            "php": "7.2.0"
++    },
 +    "extra": {
 +        "symfony": {
 +            "id": "01C65K0VA6Z1GRAWM53MRGHQF2",
 +            "allow-contrib": true
-         }
++        }
      }
  }
 diff --git a/composer.lock b/composer.lock
-index b2e1c5d..6d823f8 100644
+index e15974e..07ff764 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,67 +4,8 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "d784641fcaee6947c6af8f10511b17b3",
-+    "content-hash": "df07fb06083fb9b7e3fc09d7edd44845",
+-    "content-hash": "b5149e975f5e98ed85f908f8ce007121",
++    "content-hash": "8730cacba4cc218b91f7d313f2037b08",
      "packages": [
 -        {
 -            "name": "composer/ca-bundle",

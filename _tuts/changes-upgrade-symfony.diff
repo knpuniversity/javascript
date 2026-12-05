@@ -22,7 +22,7 @@ index 4d12f1b..20d4525 100644
 +        address: 'ryan@pumpup.example.com'
 +        sender_name: Ryan
 diff --git a/composer.json b/composer.json
-index 82f999d..36e5a02 100644
+index d436659..2f69bde 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -18,7 +18,7 @@
@@ -44,15 +44,15 @@ index 82f999d..36e5a02 100644
          "doctrine/doctrine-migrations-bundle": "^1.2",
          "friendsofsymfony/jsrouting-bundle": "^1.6",
 diff --git a/composer.lock b/composer.lock
-index 70aaf37..b2e1c5d 100644
+index 902b797..e15974e 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,8 +4,67 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "5a362d595515cba226b41cc064e210d9",
-+    "content-hash": "d784641fcaee6947c6af8f10511b17b3",
+-    "content-hash": "cfbac1ab70664a174bfd3bcc011277a2",
++    "content-hash": "b5149e975f5e98ed85f908f8ce007121",
      "packages": [
 +        {
 +            "name": "composer/ca-bundle",

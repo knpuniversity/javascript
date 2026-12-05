@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 605ad8d..a4ae6db 100644
+index 47ec02a..6f4dc3c 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -48,6 +48,7 @@
@@ -11,15 +11,15 @@ index 605ad8d..a4ae6db 100644
          "symfony/stopwatch": "^3.3|^4.0",
          "symfony/var-dumper": "^3.3|^4.0",
 diff --git a/composer.lock b/composer.lock
-index 98ca9d5..2a64b3d 100644
+index 0ae962e..ee4f878 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "284792c82e4d38480e01c206261cea76",
-+    "content-hash": "47b4b87313f8e367ebd5e724313c3eb0",
+-    "content-hash": "e46127d03653e1a7974799bef208ba8f",
++    "content-hash": "88f80ac7050ccc6d1a69fa8f6d9dc7d5",
      "packages": [
          {
              "name": "composer/package-versions-deprecated",

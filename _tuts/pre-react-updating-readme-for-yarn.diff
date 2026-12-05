@@ -20,7 +20,7 @@ index 393dedd..e551555 100644
  
  You can use Nginx or Apache, but the built-in web server works
 diff --git a/composer.json b/composer.json
-index 31aad69..605ad8d 100644
+index c09fc54..47ec02a 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -16,6 +16,7 @@
@@ -68,26 +68,26 @@ index 31aad69..605ad8d 100644
          "symfony/web-server-bundle": "^4.0"
      },
      "config": {
-@@ -52,6 +61,9 @@
-         "sort-packages": true,
+@@ -53,6 +62,9 @@
          "platform": {
              "php": "7.2.0"
-+        },
+         },
 +        "allow-plugins": {
 +            "symfony/flex": true
-         }
-     },
-     "replace": {
++        },
+         "policy": {
+             "advisories": {
+                 "block": false
 diff --git a/composer.lock b/composer.lock
-index 4373f38..98ca9d5 100644
+index daea119..0ae962e 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "ab502f15084d4ae47d1aeb9898862dbb",
-+    "content-hash": "284792c82e4d38480e01c206261cea76",
+-    "content-hash": "a4654ddd330241b09e5160dfb74b0e10",
++    "content-hash": "e46127d03653e1a7974799bef208ba8f",
      "packages": [
          {
              "name": "composer/package-versions-deprecated",

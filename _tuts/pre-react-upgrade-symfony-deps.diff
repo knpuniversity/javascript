@@ -15,7 +15,7 @@ index e7a1938..82412fe 100644
  
  ###> symfony/phpunit-bridge ###
 diff --git a/composer.json b/composer.json
-index 3517315..31aad69 100644
+index 34bec76..c09fc54 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -22,7 +22,7 @@
@@ -28,15 +28,15 @@ index 3517315..31aad69 100644
          "symfony/asset": "^4.0",
          "symfony/console": "^4.0",
 diff --git a/composer.lock b/composer.lock
-index 6d823f8..4373f38 100644
+index 07ff764..daea119 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "df07fb06083fb9b7e3fc09d7edd44845",
-+    "content-hash": "ab502f15084d4ae47d1aeb9898862dbb",
+-    "content-hash": "8730cacba4cc218b91f7d313f2037b08",
++    "content-hash": "a4654ddd330241b09e5160dfb74b0e10",
      "packages": [
          {
              "name": "composer/package-versions-deprecated",
